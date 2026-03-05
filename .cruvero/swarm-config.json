@@ -1,0 +1,52 @@
+{
+  "agents": [
+    {
+      "role": "Cruvero Plan Architect v2",
+      "promptVersion": "v2",
+      "kbRefs": [
+        "github.com/cruvero/cruvero-mcp-k8s@dev"
+      ]
+    }
+  ],
+  "auditPrompts": {
+    "acceptanceCriteria": "docs/AUDIT/acceptance-criteria.md",
+    "phase-1": "docs/AUDIT/phase-audit-1.md",
+    "phase-2": "docs/AUDIT/phase-audit-2.md",
+    "phase-3": "docs/AUDIT/phase-audit-3.md",
+    "phase-4": "docs/AUDIT/phase-audit-4.md",
+    "riskMatrix": "docs/AUDIT/risk-matrix.md"
+  },
+  "createdAt": "2026-03-05T21:32:43Z",
+  "dependencyGraph": [
+    {
+      "from": "cruvero/cruvero-mcp-k8s@dev",
+      "to": "cruvero-mcp-sonarqube",
+      "risk": 0.2
+    }
+  ],
+  "knowledgeBases": [
+    "github.com/cruvero/cruvero-mcp-k8s@dev"
+  ],
+  "modelOverride": "grok-code-fast-1",
+  "phasePlans": {
+    "phase-1": "docs/PHASE_PLANS/phase-1.md",
+    "phase-2": "docs/PHASE_PLANS/phase-2.md",
+    "phase-3": "docs/PHASE_PLANS/phase-3.md",
+    "phase-4": "docs/PHASE_PLANS/phase-4.md"
+  },
+  "planId": "af8b082b-e6b3-4913-bbe0-b2deb848c06a",
+  "promptVersions": {
+    "Cruvero Plan Architect v2": "v2"
+  },
+  "referenceRepo": "cruvero/cruvero-mcp-k8s@dev",
+  "referenceRepos": [
+    {
+      "branch": "dev",
+      "id": "cruvero__cruvero-mcp-k8s@dev",
+      "indexedTokens": 132241,
+      "owner": "cruvero",
+      "repo": "cruvero-mcp-k8s",
+      "slot": 1
+    }
+  ]
+}
